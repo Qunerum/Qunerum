@@ -2,7 +2,7 @@ name: Update BIO
 
 on:
   schedule:
-    - cron: '0 11 * * *'
+    - cron: '0 22 * * *'
   workflow_dispatch:
 
 jobs:
