@@ -21,34 +21,34 @@
 <text x="20" y="400.0" fill="#7ee787" font-family="monospace" font-size="12">Followers: 7</text>
 <text x="20" y="420.0" fill="#7ee787" font-family="monospace" font-size="12">Following: 9</text>
 <text x="20" y="440.0" fill="#7ee787" font-family="monospace" font-size="12">Stars: 3</text>
-<text x="20" y="464" fill="#444" font-family="monospace" font-size="12">Last update: 26.12.2026 - 19:52</text>
+<text x="20" y="464" fill="#444" font-family="monospace" font-size="12">Last update: 27.12.2026 - 20:18</text>
 <line x1="350.0" y1="2" x2="350.0" y2="478" stroke="#f0b2bc" stroke-width="2" stroke-dasharray="0 0"/>
-<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#555555" stroke-width="40" stroke-dasharray="425.868629 439.822972" stroke-dashoffset="-0.000000" transform="rotate(-90 895.0 125.0)"/>
-<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#f1e05a" stroke-width="40" stroke-dasharray="5.368954 439.822972" stroke-dashoffset="-425.868629" transform="rotate(-90 895.0 125.0)"/>
-<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#3572A5" stroke-width="40" stroke-dasharray="4.030628 439.822972" stroke-dashoffset="-431.237584" transform="rotate(-90 895.0 125.0)"/>
-<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#663399" stroke-width="40" stroke-dasharray="1.777247 439.822972" stroke-dashoffset="-435.268212" transform="rotate(-90 895.0 125.0)"/>
-<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#6E4C13" stroke-width="40" stroke-dasharray="1.331718 439.822972" stroke-dashoffset="-437.045459" transform="rotate(-90 895.0 125.0)"/>
-<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#427819" stroke-width="40" stroke-dasharray="0.860799 439.822972" stroke-dashoffset="-438.377176" transform="rotate(-90 895.0 125.0)"/>
-<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#e34c26" stroke-width="40" stroke-dasharray="0.513002 439.822972" stroke-dashoffset="-439.237976" transform="rotate(-90 895.0 125.0)"/>
-<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#8b949e" stroke-width="40" stroke-dasharray="0.071994 439.822972" stroke-dashoffset="-439.750977" transform="rotate(-90 895.0 125.0)"/>
+<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#555555" stroke-width="40" stroke-dasharray="426.291345 439.822972" stroke-dashoffset="-0.000000" transform="rotate(-90 895.0 125.0)"/>
+<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#f1e05a" stroke-width="40" stroke-dasharray="5.355821 439.822972" stroke-dashoffset="-426.291345" transform="rotate(-90 895.0 125.0)"/>
+<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#3572A5" stroke-width="40" stroke-dasharray="4.020769 439.822972" stroke-dashoffset="-431.647166" transform="rotate(-90 895.0 125.0)"/>
+<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#663399" stroke-width="40" stroke-dasharray="1.772899 439.822972" stroke-dashoffset="-435.667934" transform="rotate(-90 895.0 125.0)"/>
+<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#6E4C13" stroke-width="40" stroke-dasharray="1.328460 439.822972" stroke-dashoffset="-437.440833" transform="rotate(-90 895.0 125.0)"/>
+<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#e34c26" stroke-width="40" stroke-dasharray="0.511747 439.822972" stroke-dashoffset="-438.769293" transform="rotate(-90 895.0 125.0)"/>
+<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#427819" stroke-width="40" stroke-dasharray="0.470113 439.822972" stroke-dashoffset="-439.281040" transform="rotate(-90 895.0 125.0)"/>
+<circle cx="895.0" cy="125.0" r="70.0" fill="none" stroke="#8b949e" stroke-width="40" stroke-dasharray="0.071818 439.822972" stroke-dashoffset="-439.751153" transform="rotate(-90 895.0 125.0)"/>
 <circle cx="895.0" cy="125.0" r="50.00" fill="#0d1117"/>
 <circle cx="895.0" cy="125.0" r="45" fill="#f0b2bc"/>
 <circle cx="895.0" cy="125.0" r="40" fill="#0d1117"/>
 <rect x="595.0" y="20" width="200" height="136" rx="5" fill="#000"/>
 <circle cx="605.0" cy="32" r="4" fill="#555555"/>
-<text x="615.0" y="36" fill="#555555" font-family="monospace" font-weight="bold" font-size="12">1. C (96.83%)</text>
+<text x="615.0" y="36" fill="#555555" font-family="monospace" font-weight="bold" font-size="12">1. C (96.92%)</text>
 <circle cx="605.0" cy="48" r="4" fill="#f1e05a"/>
 <text x="615.0" y="52" fill="#f1e05a" font-family="monospace" font-weight="bold" font-size="12">2. JavaScript (1.22%)</text>
 <circle cx="605.0" cy="64" r="4" fill="#3572A5"/>
-<text x="615.0" y="68" fill="#3572A5" font-family="monospace" font-weight="bold" font-size="12">3. Python (0.92%)</text>
+<text x="615.0" y="68" fill="#3572A5" font-family="monospace" font-weight="bold" font-size="12">3. Python (0.91%)</text>
 <circle cx="605.0" cy="80" r="4" fill="#663399"/>
 <text x="615.0" y="84" fill="#663399" font-family="monospace" font-weight="bold" font-size="12">4. CSS (0.40%)</text>
 <circle cx="605.0" cy="96" r="4" fill="#6E4C13"/>
 <text x="615.0" y="100" fill="#6E4C13" font-family="monospace" font-weight="bold" font-size="12">5. Assembly (0.30%)</text>
-<circle cx="605.0" cy="112" r="4" fill="#427819"/>
-<text x="615.0" y="116" fill="#427819" font-family="monospace" font-weight="bold" font-size="12">6. Makefile (0.20%)</text>
-<circle cx="605.0" cy="128" r="4" fill="#e34c26"/>
-<text x="615.0" y="132" fill="#e34c26" font-family="monospace" font-weight="bold" font-size="12">7. HTML (0.12%)</text>
+<circle cx="605.0" cy="112" r="4" fill="#e34c26"/>
+<text x="615.0" y="116" fill="#e34c26" font-family="monospace" font-weight="bold" font-size="12">6. HTML (0.12%)</text>
+<circle cx="605.0" cy="128" r="4" fill="#427819"/>
+<text x="615.0" y="132" fill="#427819" font-family="monospace" font-weight="bold" font-size="12">7. Makefile (0.11%)</text>
 <circle cx="605.0" cy="144" r="4" fill="#8b949e"/>
 <text x="615.0" y="148" fill="#8b949e" font-family="monospace" font-weight="bold" font-size="12">8. Linker Script (0.02%)</text>
 <line x1="585.0" y1="2" x2="585.0" y2="250" stroke="#f0b2bc" stroke-width="2" stroke-dasharray="0 0"/>
@@ -60,8 +60,8 @@
 <text x="370.0" y="98" fill="#ccc" font-family="monospace" font-weight="bold" font-size="11">4. QFont (148.1 KiB)</text>
 <text x="370.0" y="116" fill="#ccc" font-family="monospace" font-weight="bold" font-size="11">5. QCodePlus (33.3 KiB)</text>
 <text x="370.0" y="134" fill="#ccc" font-family="monospace" font-weight="bold" font-size="11">6. QCode (30.5 KiB)</text>
-<text x="370.0" y="152" fill="#ccc" font-family="monospace" font-weight="bold" font-size="11">7. CrossCalc (21.5 KiB)</text>
-<text x="370.0" y="170" fill="#ccc" font-family="monospace" font-weight="bold" font-size="11">8. Qune (18.6 KiB)</text>
+<text x="370.0" y="152" fill="#ccc" font-family="monospace" font-weight="bold" font-size="11">7. Qune (21.6 KiB)</text>
+<text x="370.0" y="170" fill="#ccc" font-family="monospace" font-weight="bold" font-size="11">8. CrossCalc (21.5 KiB)</text>
 <text x="370.0" y="188" fill="#ccc" font-family="monospace" font-weight="bold" font-size="11">9. QAsm (15.5 KiB)</text>
 <text x="364.0" y="206" fill="#ccc" font-family="monospace" font-weight="bold" font-size="11">10. Qunerum (11.3 KiB)</text>
 <text x="360.0" y="240" fill="#444" font-family="monospace" font-size="12">All bytes: 1.2 MiB</text>
@@ -80,7 +80,7 @@
 <line x1="380.0" y1="312.8571428571429" x2="980.0" y2="312.8571428571429" stroke="#333" stroke-width="0.4" stroke-dasharray="0 0"/>
 <text x="365.0" y="293.0" fill="#aaa" font-family="monospace" font-size="10">7</text>
 <line x1="380.0" y1="290.0" x2="980.0" y2="290.0" stroke="#333" stroke-width="0.4" stroke-dasharray="0 0"/>
-<text x="390.0" y="274" fill="#aaa" font-family="monospace" font-size="16">54 commits in December 2026</text>
+<text x="390.0" y="274" fill="#aaa" font-family="monospace" font-size="16">58 commits in December 2026</text>
 <line x1="380.0" y1="450" x2="380.0" y2="290" stroke="#333" stroke-width="0.4" stroke-dasharray="0 0"/>
 <text x="370.0" y="462" fill="#aaa" font-family="monospace" font-size="10">0</text>
 <line x1="399.35483870967744" y1="450" x2="399.35483870967744" y2="290" stroke="#333" stroke-width="0.4" stroke-dasharray="0 0"/>
@@ -184,12 +184,14 @@
 <line x1="844.516129032258" y1="404.2857142857143" x2="863.8709677419355" y2="404.2857142857143" stroke="#f0b2bc" stroke-width="2" stroke-dasharray="0 0"/>
 <circle cx="863.8709677419355" cy="404.2857142857143" r="2.5" fill="#f0b2bc"/>
 <line x1="883.2258064516129" y1="450" x2="883.2258064516129" y2="290" stroke="#333" stroke-width="0.4" stroke-dasharray="0 0"/>
-<text x="878.2258064516129" y="462" fill="#ccc" font-family="monospace" font-weight="bold" font-size="10">26</text>
-<line x1="883.2258064516129" y1="450" x2="883.2258064516129" y2="404.2857142857143" stroke="#888" stroke-width="1" stroke-dasharray="5 5"/>
-<line x1="863.8709677419355" y1="404.2857142857143" x2="883.2258064516129" y2="404.2857142857143" stroke="#f0b2bc" stroke-width="2" stroke-dasharray="0 0"/>
-<circle cx="883.2258064516129" cy="404.2857142857143" r="2.5" fill="#f0b2bc"/>
+<text x="878.2258064516129" y="462" fill="#aaa" font-family="monospace" font-size="10">26</text>
+<line x1="863.8709677419355" y1="404.2857142857143" x2="883.2258064516129" y2="381.42857142857144" stroke="#f0b2bc" stroke-width="2" stroke-dasharray="0 0"/>
+<circle cx="883.2258064516129" cy="381.42857142857144" r="2.5" fill="#f0b2bc"/>
 <line x1="902.5806451612904" y1="450" x2="902.5806451612904" y2="290" stroke="#333" stroke-width="0.4" stroke-dasharray="0 0"/>
-<text x="897.5806451612904" y="462" fill="#aaa" font-family="monospace" font-size="10">27</text>
+<text x="897.5806451612904" y="462" fill="#ccc" font-family="monospace" font-weight="bold" font-size="10">27</text>
+<line x1="902.5806451612904" y1="450" x2="902.5806451612904" y2="381.42857142857144" stroke="#888" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="883.2258064516129" y1="381.42857142857144" x2="902.5806451612904" y2="381.42857142857144" stroke="#f0b2bc" stroke-width="2" stroke-dasharray="0 0"/>
+<circle cx="902.5806451612904" cy="381.42857142857144" r="2.5" fill="#f0b2bc"/>
 <line x1="921.9354838709678" y1="450" x2="921.9354838709678" y2="290" stroke="#333" stroke-width="0.4" stroke-dasharray="0 0"/>
 <text x="916.9354838709678" y="462" fill="#aaa" font-family="monospace" font-size="10">28</text>
 <line x1="941.2903225806451" y1="450" x2="941.2903225806451" y2="290" stroke="#333" stroke-width="0.4" stroke-dasharray="0 0"/>
